@@ -4,7 +4,7 @@ US law
 
 In the United States, the Berne Convention Implementation Act of 1988, effective March 1, 1989, removed the requirement for the copyright symbol from U.S. copyright law, but its presence or absence is legally significant on works published before that date, and it continues to affect remedies available to a copyright holder whose work is infringed.
 
-History	Edit
+History
 
 Prior symbols indicating a work's copyright status are seen in Scottish almanacs of the 1670s; books included a printed copy of the local coat-of-arms to indicate their authenticity.[3]
 
